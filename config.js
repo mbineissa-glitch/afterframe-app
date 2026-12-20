@@ -1,0 +1,1 @@
+window.AF_CONFIG = {"supabaseUrl":"https://mobrqpalqnzvegheqhlj.supabase.co","supabaseKey":"sb_publishable_IML3TU2aDQsHg0zXV_Zl2w_Ksn1v0Ls","tmdbKey":"d3f04e7574bc0c1171090fd93c87794c","region":"KW"};

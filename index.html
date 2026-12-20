@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111619">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Afterframe">
+  <meta name="description" content="Find your next great story. Track films, shows and anime, all in one personal library.">
+  <title>Afterframe — Find your next great story</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="preconnect" href="https://image.tmdb.org">
+  <link rel="preconnect" href="https://api.themoviedb.org">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mobile-header">
+    <button class="logo" data-nav="home" aria-label="Afterframe home"><span class="logo-mark"><i></i><i></i><i></i></span><span>afterframe<span class="logo-dot">.</span></span></button>
+    <div class="header-actions"><button class="icon-btn" data-action="quick-search" aria-label="Search titles" id="header-search"></button><button class="avatar" data-nav="profile" aria-label="Profile" id="header-avatar">A</button></div>
+  </header>
+  <aside class="sidebar">
+    <button class="logo" data-nav="home" aria-label="Afterframe home"><span class="logo-mark"><i></i><i></i><i></i></span><span>afterframe<span class="logo-dot">.</span></span></button>
+    <nav id="desktop-nav" aria-label="Main navigation"></nav>
+    <div class="side-bottom"><div class="side-line"></div><button class="side-account" data-nav="profile"><span class="avatar">A</span><span><b id="desktop-account">Your profile</b><small id="desktop-sync">On this device</small></span></button></div>
+  </aside>
+  <main id="content" tabindex="-1" aria-label="Afterframe"></main>
+  <nav id="mobile-nav" class="bottom-nav" aria-label="Main navigation"></nav>
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.50.0/dist/umd/supabase.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
